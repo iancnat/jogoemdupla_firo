@@ -21,3 +21,5 @@ Desenvolvido por: Enzo Vasconcelos e Silva e Ian Flávio Borges.
 Ferramentas e tecnologias: Python e biblioteca Pygame.
 
 Apoio de inteligência artificial: Foi utilizada inteligência artificial como auxílio no desenvolvimento da identificação dos cliques do mouse.
+
+LINK DO VÍDEO JOGANDO O FIRO: https://www.loom.com/share/ff4f5dd9cff842498e6ae5537aa4b622
